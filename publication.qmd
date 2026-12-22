@@ -36,7 +36,7 @@ With Elisa Dienesch.
 
 ## Economic Geography (Selected)
 
-I am specialized in Economic Geography, a field which examines the spatial distribution of economic activities. I initially developed theoretical models at the intersection of international trade and urban economics to study the local impact of globalization. More recently, my research has turned empirical, focusing on urban economics or international trade.
+I am specialized in Economic Geography, a field which examines the spatial distribution of economic activities. I initially developed theoretical models at the intersection of international trade and urban economics to study the local impact of globalization. More recently, my research has turned empirical, focusing on urban economics or international trade. The work on cities and digital platforms that I carry out with colleagues in the AquiAirbnb (Nouvelle-Aquitaine Region) and NETURB (ANR) projects is available on the [Platform & Cities](https://platform-and-cities.com/en/index-en.html) website.
 
 :::: {.paper-list}
 
