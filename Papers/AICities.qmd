@@ -1,0 +1,70 @@
+---
+title: ""
+pagetitle: "Artificial Intelligence and its Consequences for French Cities — Fabien Candau"
+description: "Working paper by Fabien Candau on the effect of artificial intelligence on real wages across French cities, in a quantitative spatial model where AI erodes agglomeration economies."
+title-block-style: none
+include-in-header:
+  text: |
+    <meta name="citation_title" content="Artificial Intelligence and its Consequences for French Cities">
+    <meta name="citation_author" content="Candau, Fabien">
+    <meta name="citation_author_institution" content="Université de Pau et des Pays de l'Adour, CNRS, TREE">
+    <meta name="citation_publication_date" content="2026">
+    <meta name="citation_online_date" content="2026/12/27">
+    <meta name="citation_technical_report_institution" content="Université de Pau et des Pays de l'Adour, TREE">
+    <meta name="citation_pdf_url" content="https://fcandau.github.io/Homepage/Research/Candau_AI_French_Cities.pdf">
+    <meta name="citation_abstract_html_url" content="https://fcandau.github.io/Homepage/Papers/AICities.html">
+    <meta name="citation_language" content="en">
+    <meta name="citation_keywords" content="artificial intelligence; agglomeration economies; cities; quantitative spatial model; France">
+    <meta name="citation_abstract" content="This paper analyzes how real wages may be affected by artificial intelligence (AI) across different French cities. We develop a quantitative spatial model of local labor markets where AI erodes agglomeration economies. We then determine the thresholds at which AI lowers real wages in the largest city by displacing enough of the learning between workers that makes dense cities productive. Other cities gain on average, whatever the size of the erosion. However, the gains of small and intermediate cities come from the assumption of a perfectly elastic supply of capital. When the stock of capital does not adjust, real wages can fall on average in every group of cities. Without erosion and with an elastic supply of capital, every city gains.">
+    <meta name="DC.title" content="Artificial Intelligence and its Consequences for French Cities">
+    <meta name="DC.creator" content="Fabien Candau">
+    <meta name="DC.date" content="2026">
+    <meta name="DC.type" content="Text.WorkingPaper">
+    <link rel="canonical" href="https://fcandau.github.io/Homepage/Papers/AICities.html">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ScholarlyArticle",
+      "headline": "Artificial Intelligence and its Consequences for French Cities",
+      "name": "Artificial Intelligence and its Consequences for French Cities",
+      "author": [
+        {"@type": "Person", "name": "Fabien Candau", "affiliation": {"@type": "Organization", "name": "Université de Pau et des Pays de l'Adour, CNRS, TREE"}}
+      ],
+      "datePublished": "2026",
+      "inLanguage": "en",
+      "genre": "Working paper",
+      "keywords": "artificial intelligence, agglomeration economies, cities, quantitative spatial model, France",
+      "url": "https://fcandau.github.io/Homepage/Papers/AICities.html",
+      "encoding": {"@type": "MediaObject", "encodingFormat": "application/pdf", "contentUrl": "https://fcandau.github.io/Homepage/Research/Candau_AI_French_Cities.pdf"},
+      "abstract": "This paper analyzes how real wages may be affected by artificial intelligence (AI) across different French cities. We develop a quantitative spatial model of local labor markets where AI erodes agglomeration economies. We then determine the thresholds at which AI lowers real wages in the largest city by displacing enough of the learning between workers that makes dense cities productive. Other cities gain on average, whatever the size of the erosion. However, the gains of small and intermediate cities come from the assumption of a perfectly elastic supply of capital. When the stock of capital does not adjust, real wages can fall on average in every group of cities. Without erosion and with an elastic supply of capital, every city gains."
+    }
+    </script>
+---
+
+## Artificial Intelligence and its Consequences for French Cities
+
+<p class="byline">Fabien Candau (UPPA, CNRS, TREE). Working paper, December 2026. SSRN 7872818.</p>
+
+[PDF](../Research/Candau_AI_French_Cities.pdf)
+
+### Abstract
+
+This paper analyzes how real wages may be affected by artificial intelligence (AI) across different French cities. We develop a quantitative spatial model of local labor markets where AI erodes agglomeration economies. We then determine the thresholds at which AI lowers real wages in the largest city by displacing enough of the learning between workers that makes dense cities productive. Other cities gain on average, whatever the size of the erosion. However, the gains of small and intermediate cities come from the assumption of a perfectly elastic supply of capital. When the stock of capital does not adjust, real wages can fall on average in every group of cities. Without erosion and with an elastic supply of capital, every city gains.
+
+**Keywords:** artificial intelligence, agglomeration economies, cities, quantitative spatial model, France
+
+**JEL classification:** R12, R13, R23, O33, J24
+
+### How to cite
+
+Candau, F. (2026). "Artificial Intelligence and its Consequences for French Cities." Working paper.
+
+```bibtex
+@unpublished{Candau2026AICities,
+  author = {Candau, Fabien},
+  title  = {Artificial Intelligence and its Consequences for French Cities},
+  year   = {2026},
+  note   = {Working paper, SSRN 7872818},
+  url    = {https://fcandau.github.io/Homepage/Papers/AICities.html}
+}
+```
